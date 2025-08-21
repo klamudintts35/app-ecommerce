@@ -4,7 +4,7 @@ import new_collection from '../Assest/new_collections';
 import Item from '../Item/Item';
 const NewCollection = () => {
   return (
-    <div className='new-collection'>
+    <div className='new-collections'>
       <h1>NEW COLLECTION</h1>
         <hr />
         <div className="collections">
